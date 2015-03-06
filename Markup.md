@@ -20,6 +20,12 @@ Of course, from this formal description we can see that all of the following are
    * `"ABC {StyleSpec:}"`
    * `"ABC {A Label}"`
 
+The formal regular expression for this would be:
+
+```
+([^\\{]+)?(\\{(([^\\|]*)\\|)?(([^:]*):)?([^\\}]*)?\\})?
+```
+
 ## Parameters
 
 For parameters, the `GroupName` is used to indicate the category that a given parameter belongs to.  If no value is given for `GroupName` (or an empty string is specified), it is assumed that the parameter doesn't belong to any particular group.
