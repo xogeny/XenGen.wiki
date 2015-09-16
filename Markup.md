@@ -5,7 +5,7 @@ This document specifies the details of how variables are documented.
 The general syntax for markup is to add a special substring (delimited with `{` and `}`) to variable descriptions.  Such descriptions will have the general form:
 
 ```
-"Description {[GroupName|][Style:][LabelString]}"
+"Description @{[GroupName|][Style:][LabelString]}"
 ```
 
 In this form, the `[]`s indicate options contents.  So, for example, the following is a legal example:
@@ -16,14 +16,14 @@ In this form, the `[]`s indicate options contents.  So, for example, the followi
 
 Of course, from this formal description we can see that all of the following are legal examples:
 
-   * `"ABC {XYZ|}"`
-   * `"ABC {StyleSpec:}"`
-   * `"ABC {A Label}"`
+   * `"ABC @{XYZ|}"`
+   * `"ABC @{StyleSpec:}"`
+   * `"ABC @{A Label}"`
 
 The formal regular expression for this would be:
 
 ```
-([^\\{]+)?(\\{(([^\\|]*)\\|)?(([^:]*):)?([^\\}]*)?\\})?
+([^\\{]+)?(@\\{(([^\\|]*)\\|)?(([^:]*):)?([^\\}]*)?\\})?
 ```
 
 ## Parameters
