@@ -23,7 +23,7 @@ Of course, from this formal description we can see that all of the following are
 The formal regular expression for this would be:
 
 ```
-([^\\{]+)?(@\\{(([^\\|]*)\\|)?(([^:]*):)?([^\\}]*)?\\})?
+([^@]+)?(@\\{(([^\\|]*)\\|)?(([^:]*):)?([^\\}]*)?\\})?
 ```
 
 ## Parameters
