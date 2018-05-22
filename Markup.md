@@ -70,7 +70,7 @@ This variable will be assumed to be an environmental condition because it is a m
 ## Design Variables
 
 ```
-parameter Modelica.SIunits.Diameter bd "@{Cylinder|Bore Diameter}"
+parameter Modelica.SIunits.Diameter bd "Cylinder Bore @{Cylinder|Bore Diameter}"
 parameter Modelica.SIunits.Length str(min=0.04,max=0.12) "@{Cylinder|slider:Stroke}"
 parameter Modelica.SIunits.Density hd "@{Materials|Head Density}"
 ```
